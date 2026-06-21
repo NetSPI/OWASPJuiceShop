@@ -93,7 +93,7 @@ export function dataExport () {
             likesCount: number
             likedBy: string
           }) => ({
-            message: review.message,
+            message: security.sanitizeSecure(review.message),
             author: review.author,
             productId: review.product,
             likesCount: review.likesCount,
